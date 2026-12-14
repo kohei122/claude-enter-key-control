@@ -1,0 +1,56 @@
+{
+  "appName": {
+    "message": "Claude Enter Key Control (by marusin)"
+  },
+  "appNameShort": {
+    "message": "Claude Enter Key Control"
+  },
+  "appDescription": {
+    "message": "Dùng Enter để xuống dòng trong Claude, tránh gửi nhầm và chọn phím tắt để gửi tin nhắn."
+  },
+  "enableEnterControl": {
+    "message": "Bật điều khiển phím Enter"
+  },
+  "sendKey": {
+    "message": "Phím tắt gửi tin nhắn"
+  },
+  "modeShift": {
+    "message": "Shift+Enter"
+  },
+  "modeCtrl": {
+    "message": "Ctrl+Enter"
+  },
+  "modeCmd": {
+    "message": "Cmd+Enter"
+  },
+  "modeCombo": {
+    "message": "Shift+Ctrl+Enter"
+  },
+  "modeShiftCmd": {
+    "message": "Shift+Cmd+Enter"
+  },
+  "modeBoth": {
+    "message": "Shift+Enter / Ctrl+Enter"
+  },
+  "modeBothMac": {
+    "message": "Shift / Ctrl / Cmd + Enter"
+  },
+  "language": {
+    "message": "Ngôn ngữ"
+  },
+  "languageSetting": {
+    "message": "Ngôn ngữ giao diện"
+  },
+  "versionLabel": {
+    "message": "Phiên bản"
+  },
+  "otherExtensions": {
+    "message": "Xem tiện ích Chrome"
+  },
+  "detailsLabel": {
+    "message": "Chi tiết"
+  },
+  "modeAuto": {
+    "message": "Tự động"
+  }
+}

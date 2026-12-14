@@ -82,7 +82,7 @@
 
     .language-setting-label {
       min-width: 0;
-      white-space: nowrap;
+      overflow-wrap: anywhere;
     }
 
     .language-select {
@@ -111,7 +111,7 @@
     }
 
     .version-row {
-      margin-left: auto;
+      margin-inline-start: auto;
       white-space: nowrap;
       font-size: 12px;
       color: #444;
@@ -154,7 +154,7 @@
     <div class="language-setting-row">
       <span class="language-setting-label" id="language-setting-label"></span>
       <select id="language-select" class="language-select" aria-label="Language setting">
-        <option value="auto">Auto</option>
+        <option value="auto" data-i18n="modeAuto">Auto</option>
         <option value="en">EN</option>
         <option value="ja">JA</option>
         <option value="ko">KO</option>
@@ -162,12 +162,25 @@
         <option value="zh_TW">ZH-TW</option>
         <option value="es">ES</option>
         <option value="pt_BR">PT-BR</option>
+        <option value="fr">FR</option>
+        <option value="de">DE</option>
+        <option value="it">IT</option>
+        <option value="ru">RU</option>
+        <option value="hi">HI</option>
+        <option value="id">ID</option>
+        <option value="vi">VI</option>
+        <option value="th">TH</option>
+        <option value="tr">TR</option>
+        <option value="ar">AR</option>
+        <option value="nl">NL</option>
+        <option value="pl">PL</option>
+        <option value="uk">UK</option>
       </select>
     </div>
 
     <div class="popup-footer">
       <a class="other-extensions" id="other-extensions-link" href="#"></a>
-      <div class="version-row" id="app-version">v</div>
+      <div class="version-row" id="app-version" dir="ltr">v</div>
     </div>
   </div>
 

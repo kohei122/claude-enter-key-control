@@ -1,0 +1,56 @@
+{
+  "appName": {
+    "message": "Claude Enter Key Control (by marusin)"
+  },
+  "appNameShort": {
+    "message": "Claude Enter Key Control"
+  },
+  "appDescription": {
+    "message": "Usa Invio per andare a capo in Claude, evita invii accidentali e scegli la tua scorciatoia per inviare i messaggi."
+  },
+  "enableEnterControl": {
+    "message": "Attiva il controllo del tasto Invio"
+  },
+  "sendKey": {
+    "message": "Scorciatoia di invio"
+  },
+  "modeShift": {
+    "message": "Shift+Enter"
+  },
+  "modeCtrl": {
+    "message": "Ctrl+Enter"
+  },
+  "modeCmd": {
+    "message": "Cmd+Enter"
+  },
+  "modeCombo": {
+    "message": "Shift+Ctrl+Enter"
+  },
+  "modeShiftCmd": {
+    "message": "Shift+Cmd+Enter"
+  },
+  "modeBoth": {
+    "message": "Shift+Enter / Ctrl+Enter"
+  },
+  "modeBothMac": {
+    "message": "Shift / Ctrl / Cmd + Enter"
+  },
+  "language": {
+    "message": "Lingua"
+  },
+  "languageSetting": {
+    "message": "Lingua dell’interfaccia"
+  },
+  "versionLabel": {
+    "message": "Versione"
+  },
+  "otherExtensions": {
+    "message": "Mostra le estensioni di Chrome"
+  },
+  "detailsLabel": {
+    "message": "Dettagli"
+  },
+  "modeAuto": {
+    "message": "Automatico"
+  }
+}

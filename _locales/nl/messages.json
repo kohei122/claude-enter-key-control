@@ -1,0 +1,56 @@
+{
+  "appName": {
+    "message": "Claude Enter Key Control (by marusin)"
+  },
+  "appNameShort": {
+    "message": "Claude Enter Key Control"
+  },
+  "appDescription": {
+    "message": "Gebruik Enter voor een nieuwe regel in Claude, voorkom onbedoeld verzenden en kies je eigen sneltoets om berichten te versturen."
+  },
+  "enableEnterControl": {
+    "message": "Besturing van de Enter-toets inschakelen"
+  },
+  "sendKey": {
+    "message": "Sneltoets voor verzenden"
+  },
+  "modeShift": {
+    "message": "Shift+Enter"
+  },
+  "modeCtrl": {
+    "message": "Ctrl+Enter"
+  },
+  "modeCmd": {
+    "message": "Cmd+Enter"
+  },
+  "modeCombo": {
+    "message": "Shift+Ctrl+Enter"
+  },
+  "modeShiftCmd": {
+    "message": "Shift+Cmd+Enter"
+  },
+  "modeBoth": {
+    "message": "Shift+Enter / Ctrl+Enter"
+  },
+  "modeBothMac": {
+    "message": "Shift / Ctrl / Cmd + Enter"
+  },
+  "language": {
+    "message": "Taal"
+  },
+  "languageSetting": {
+    "message": "Weergavetaal"
+  },
+  "versionLabel": {
+    "message": "Versie"
+  },
+  "otherExtensions": {
+    "message": "Chrome-extensies bekijken"
+  },
+  "detailsLabel": {
+    "message": "Details"
+  },
+  "modeAuto": {
+    "message": "Automatisch"
+  }
+}

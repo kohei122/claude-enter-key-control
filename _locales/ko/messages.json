@@ -49,5 +49,8 @@
   },
   "detailsLabel": {
     "message": "상세 설정"
+  },
+  "modeAuto": {
+    "message": "자동"
   }
 }

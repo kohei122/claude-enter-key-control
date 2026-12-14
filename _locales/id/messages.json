@@ -1,0 +1,56 @@
+{
+  "appName": {
+    "message": "Claude Enter Key Control (by marusin)"
+  },
+  "appNameShort": {
+    "message": "Claude Enter Key Control"
+  },
+  "appDescription": {
+    "message": "Gunakan Enter untuk membuat baris baru di Claude, cegah pesan terkirim tanpa sengaja, dan pilih pintasan untuk mengirim."
+  },
+  "enableEnterControl": {
+    "message": "Aktifkan kontrol tombol Enter"
+  },
+  "sendKey": {
+    "message": "Pintasan untuk mengirim"
+  },
+  "modeShift": {
+    "message": "Shift+Enter"
+  },
+  "modeCtrl": {
+    "message": "Ctrl+Enter"
+  },
+  "modeCmd": {
+    "message": "Cmd+Enter"
+  },
+  "modeCombo": {
+    "message": "Shift+Ctrl+Enter"
+  },
+  "modeShiftCmd": {
+    "message": "Shift+Cmd+Enter"
+  },
+  "modeBoth": {
+    "message": "Shift+Enter / Ctrl+Enter"
+  },
+  "modeBothMac": {
+    "message": "Shift / Ctrl / Cmd + Enter"
+  },
+  "language": {
+    "message": "Bahasa"
+  },
+  "languageSetting": {
+    "message": "Bahasa tampilan"
+  },
+  "versionLabel": {
+    "message": "Versi"
+  },
+  "otherExtensions": {
+    "message": "Lihat ekstensi Chrome"
+  },
+  "detailsLabel": {
+    "message": "Detail"
+  },
+  "modeAuto": {
+    "message": "Otomatis"
+  }
+}

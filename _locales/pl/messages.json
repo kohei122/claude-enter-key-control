@@ -1,0 +1,56 @@
+{
+  "appName": {
+    "message": "Claude Enter Key Control (by marusin)"
+  },
+  "appNameShort": {
+    "message": "Claude Enter Key Control"
+  },
+  "appDescription": {
+    "message": "Użyj Enter, aby rozpocząć nowy wiersz w Claude. Unikaj przypadkowego wysyłania i wybierz skrót do wysyłania wiadomości."
+  },
+  "enableEnterControl": {
+    "message": "Włącz sterowanie klawiszem Enter"
+  },
+  "sendKey": {
+    "message": "Skrót do wysyłania"
+  },
+  "modeShift": {
+    "message": "Shift+Enter"
+  },
+  "modeCtrl": {
+    "message": "Ctrl+Enter"
+  },
+  "modeCmd": {
+    "message": "Cmd+Enter"
+  },
+  "modeCombo": {
+    "message": "Shift+Ctrl+Enter"
+  },
+  "modeShiftCmd": {
+    "message": "Shift+Cmd+Enter"
+  },
+  "modeBoth": {
+    "message": "Shift+Enter / Ctrl+Enter"
+  },
+  "modeBothMac": {
+    "message": "Shift / Ctrl / Cmd + Enter"
+  },
+  "language": {
+    "message": "Język"
+  },
+  "languageSetting": {
+    "message": "Język interfejsu"
+  },
+  "versionLabel": {
+    "message": "Wersja"
+  },
+  "otherExtensions": {
+    "message": "Zobacz rozszerzenia Chrome"
+  },
+  "detailsLabel": {
+    "message": "Szczegóły"
+  },
+  "modeAuto": {
+    "message": "Automatycznie"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "appName": {
+    "message": "Claude Enter Key Control (by marusin)"
+  },
+  "appNameShort": {
+    "message": "Claude Enter Key Control"
+  },
+  "appDescription": {
+    "message": "Натискайте Enter для нового рядка в Claude, уникайте випадкового надсилання й вибирайте зручну комбінацію для надсилання."
+  },
+  "enableEnterControl": {
+    "message": "Увімкнути керування клавішею Enter"
+  },
+  "sendKey": {
+    "message": "Комбінація для надсилання"
+  },
+  "modeShift": {
+    "message": "Shift+Enter"
+  },
+  "modeCtrl": {
+    "message": "Ctrl+Enter"
+  },
+  "modeCmd": {
+    "message": "Cmd+Enter"
+  },
+  "modeCombo": {
+    "message": "Shift+Ctrl+Enter"
+  },
+  "modeShiftCmd": {
+    "message": "Shift+Cmd+Enter"
+  },
+  "modeBoth": {
+    "message": "Shift+Enter / Ctrl+Enter"
+  },
+  "modeBothMac": {
+    "message": "Shift / Ctrl / Cmd + Enter"
+  },
+  "language": {
+    "message": "Мова"
+  },
+  "languageSetting": {
+    "message": "Мова інтерфейсу"
+  },
+  "versionLabel": {
+    "message": "Версія"
+  },
+  "otherExtensions": {
+    "message": "Переглянути розширення Chrome"
+  },
+  "detailsLabel": {
+    "message": "Докладніше"
+  },
+  "modeAuto": {
+    "message": "Автоматично"
+  }
+}
