@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "在 Claude 中使用 Enter 键换行，防止意外发送，并选择自己喜欢的快捷键来发送消息。"
+    "message": "在 Claude 中按 Enter 键换行，避免误发送。可选择 Shift+Enter、Ctrl+Enter、⌘+Enter 等快捷键发送消息。"
   },
   "enableEnterControl": {
     "message": "启用 Enter 控制"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "自动"
+  },
+  "welcomeFeatureA": {
+    "message": "按 Enter 键换行。"
+  },
+  "welcomeFeatureB": {
+    "message": "用您选定的快捷键发送。"
+  },
+  "welcomeThanks": {
+    "message": "感谢安装！您可以随时更改发送快捷键。"
+  },
+  "welcomeReload": {
+    "message": "请重新加载已经打开的 AI 页面。"
+  },
+  "welcomeNewLine": {
+    "message": "换行"
+  },
+  "welcomeSend": {
+    "message": "发送"
+  },
+  "welcomeTry": {
+    "message": "在这里试试快捷键"
+  },
+  "welcomePlaceholder": {
+    "message": "在这里输入内容，然后按 Enter 键换行。"
+  },
+  "welcomePractice": {
+    "message": "仅供练习。输入的内容不会发送或保存。"
+  },
+  "welcomeNewLineOkay": {
+    "message": "已换行。现在试试发送快捷键。"
+  },
+  "welcomeMatched": {
+    "message": "已识别发送快捷键。未发送任何内容。"
+  },
+  "welcomeWrongKey": {
+    "message": "试试上面显示的发送快捷键。"
+  },
+  "welcomeSettings": {
+    "message": "设置"
+  },
+  "settingsGuide": {
+    "message": "设置与使用指南"
+  },
+  "rateTitle": {
+    "message": "评价此扩展程序"
+  },
+  "serviceError": {
+    "message": "无法更新设置，请重试。"
+  },
+  "welcomeInstalled": {
+    "message": "安装完成"
+  },
+  "welcomePinTitle": {
+    "message": "固定到工具栏"
+  },
+  "welcomeOptional": {
+    "message": "可选"
+  },
+  "welcomePinDone": {
+    "message": "已成功固定！"
+  },
+  "welcomeMenuHint": {
+    "message": "从浏览器的扩展程序菜单打开设置。Edge 中若图标未显示，请打开 ⋯ → 扩展。"
+  },
+  "welcomePinHint": {
+    "message": "点击扩展程序旁的固定或在工具栏显示图标。"
+  },
+  "welcomeReady": {
+    "message": "准备就绪！"
+  },
+  "welcomeDone": {
+    "message": "已完成"
+  },
+  "welcomePending": {
+    "message": "未完成"
+  },
+  "welcomePracticeDone": {
+    "message": "换行和发送键均已测试成功！"
+  },
+  "welcomeTypeFirst": {
+    "message": "请先输入内容，再测试发送键。"
+  },
+  "welcomeOffPractice": {
+    "message": "扩展程序已关闭。您可以在扩展程序弹窗中重新开启。"
+  },
+  "welcomeOther": {
+    "message": "查看其他扩展程序"
   }
 }

@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "Claude’da yeni satır için Enter tuşunu kullanın, yanlışlıkla göndermeyi önleyin ve gönderme kısayolunuzu seçin."
+    "message": "Claude'da Enter ile satır atlayın, yanlışlıkla göndermeyin. Shift+Enter, Ctrl+Enter veya ⌘+Enter gibi bir gönderme kısayolu seçin."
   },
   "enableEnterControl": {
     "message": "Enter tuşu denetimini etkinleştir"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "Otomatik"
+  },
+  "welcomeFeatureA": {
+    "message": "Yeni satır için Enter’a basın."
+  },
+  "welcomeFeatureB": {
+    "message": "Seçtiğiniz tuşlarla gönderin."
+  },
+  "welcomeThanks": {
+    "message": "Yüklediğiniz için teşekkürler! Gönderme kısayolunu istediğiniz zaman değiştirebilirsiniz."
+  },
+  "welcomeReload": {
+    "message": "Açık olan yapay zekâ sayfalarını yenileyin."
+  },
+  "welcomeNewLine": {
+    "message": "Yeni satır"
+  },
+  "welcomeSend": {
+    "message": "Gönder"
+  },
+  "welcomeTry": {
+    "message": "Tuşları burada deneyin"
+  },
+  "welcomePlaceholder": {
+    "message": "Buraya yazın ve yeni satır için Enter’a basın."
+  },
+  "welcomePractice": {
+    "message": "Yalnızca alıştırma içindir. Buraya yazdıklarınız gönderilmez veya kaydedilmez."
+  },
+  "welcomeNewLineOkay": {
+    "message": "Yeni satır eklendi. Şimdi gönderme kısayolunuzu deneyin."
+  },
+  "welcomeMatched": {
+    "message": "Gönderme kısayolu algılandı. Hiçbir şey gönderilmedi."
+  },
+  "welcomeWrongKey": {
+    "message": "Yukarıda gösterilen gönderme kısayolunu deneyin."
+  },
+  "welcomeSettings": {
+    "message": "Ayarlar"
+  },
+  "settingsGuide": {
+    "message": "Ayarlar ve kılavuz"
+  },
+  "rateTitle": {
+    "message": "Bu uzantıyı değerlendir"
+  },
+  "serviceError": {
+    "message": "Ayarlar değiştirilemedi. Tekrar deneyin."
+  },
+  "welcomeInstalled": {
+    "message": "Kurulum tamamlandı"
+  },
+  "welcomePinTitle": {
+    "message": "Araç çubuğuna sabitle"
+  },
+  "welcomeOptional": {
+    "message": "İsteğe bağlı"
+  },
+  "welcomePinDone": {
+    "message": "Başarıyla sabitlendi!"
+  },
+  "welcomeMenuHint": {
+    "message": "Ayarlara erişmek için tarayıcının uzantılar menüsünü açın. Edge’de simge gizliyse ⋯ → Uzantılar yolunu izleyin."
+  },
+  "welcomePinHint": {
+    "message": "Uzantının yanındaki sabitleme veya araç çubuğunda gösterme simgesine tıklayın."
+  },
+  "welcomeReady": {
+    "message": "Her şey hazır!"
+  },
+  "welcomeDone": {
+    "message": "Tamamlandı"
+  },
+  "welcomePending": {
+    "message": "Tamamlanmadı"
+  },
+  "welcomePracticeDone": {
+    "message": "Her iki işlemi de başarıyla denediniz!"
+  },
+  "welcomeTypeFirst": {
+    "message": "Gönderme tuşunu denemeden önce bir şey yazın."
+  },
+  "welcomeOffPractice": {
+    "message": "Uzantı kapalı. Uzantının açılır panelinden yeniden açabilirsiniz."
+  },
+  "welcomeOther": {
+    "message": "Diğer uzantıları görün"
   }
 }

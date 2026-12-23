@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "استخدم Enter لبدء سطر جديد في Claude، وتجنب الإرسال بالخطأ، واختر اختصارًا لإرسال الرسائل."
+    "message": "استخدم Enter لسطر جديد في Claude وتجنب الإرسال غير المقصود. اختر اختصار الإرسال مثل Shift+Enter أو Ctrl+Enter أو ⌘+Enter."
   },
   "enableEnterControl": {
     "message": "تفعيل التحكم بمفتاح Enter"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "تلقائي"
+  },
+  "welcomeFeatureA": {
+    "message": "اضغط Enter لبدء سطر جديد."
+  },
+  "welcomeFeatureB": {
+    "message": "أرسل باستخدام المفاتيح التي تختارها."
+  },
+  "welcomeThanks": {
+    "message": "شكرًا للتثبيت! يمكنك تغيير اختصار الإرسال في أي وقت."
+  },
+  "welcomeReload": {
+    "message": "أعد تحميل صفحات الذكاء الاصطناعي المفتوحة بالفعل."
+  },
+  "welcomeNewLine": {
+    "message": "سطر جديد"
+  },
+  "welcomeSend": {
+    "message": "إرسال"
+  },
+  "welcomeTry": {
+    "message": "جرّب المفاتيح هنا"
+  },
+  "welcomePlaceholder": {
+    "message": "اكتب هنا واضغط Enter لبدء سطر جديد."
+  },
+  "welcomePractice": {
+    "message": "للتمرين فقط. لا يُرسل أو يُحفظ ما تكتبه هنا."
+  },
+  "welcomeNewLineOkay": {
+    "message": "تمت إضافة سطر جديد. جرّب الآن اختصار الإرسال."
+  },
+  "welcomeMatched": {
+    "message": "تم التعرّف على اختصار الإرسال. لم يُرسل شيء."
+  },
+  "welcomeWrongKey": {
+    "message": "جرّب اختصار الإرسال الموضَّح أعلاه."
+  },
+  "welcomeSettings": {
+    "message": "الإعدادات"
+  },
+  "settingsGuide": {
+    "message": "الإعدادات والدليل"
+  },
+  "rateTitle": {
+    "message": "قيّم هذه الإضافة"
+  },
+  "serviceError": {
+    "message": "تعذّر تغيير الإعدادات. يُرجى المحاولة مرة أخرى."
+  },
+  "welcomeInstalled": {
+    "message": "اكتمل التثبيت"
+  },
+  "welcomePinTitle": {
+    "message": "التثبيت في شريط الأدوات"
+  },
+  "welcomeOptional": {
+    "message": "اختياري"
+  },
+  "welcomePinDone": {
+    "message": "تم التثبيت بنجاح!"
+  },
+  "welcomeMenuHint": {
+    "message": "افتح قائمة إضافات المتصفح للوصول إلى الإعدادات. في Edge، إذا كانت الأيقونة مخفية، اختر ⋯ ثم الإضافات."
+  },
+  "welcomePinHint": {
+    "message": "انقر أيقونة التثبيت أو إظهار شريط الأدوات بجانب الإضافة."
+  },
+  "welcomeReady": {
+    "message": "أنت جاهز!"
+  },
+  "welcomeDone": {
+    "message": "مكتمل"
+  },
+  "welcomePending": {
+    "message": "غير مكتمل"
+  },
+  "welcomePracticeDone": {
+    "message": "تمت تجربة العمليتين بنجاح!"
+  },
+  "welcomeTypeFirst": {
+    "message": "اكتب نصًا قبل تجربة مفتاح الإرسال."
+  },
+  "welcomeOffPractice": {
+    "message": "الإضافة متوقفة. يمكنك إعادة تفعيلها من نافذة الإضافة المنبثقة."
+  },
+  "welcomeOther": {
+    "message": "عرض إضافات أخرى"
   }
 }

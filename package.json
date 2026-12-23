@@ -1,6 +1,6 @@
 {
   "name": "claude-enter-key-control",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "private": true,
   "description": "Local regression tests for Claude Enter Key Control",
   "scripts": {

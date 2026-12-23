@@ -1,38 +1,5 @@
-const DEFAULT_SETTINGS = {
-  enabled: true,
-  mode: "shift"
-};
-const DEV_FORCE_MAC_PLATFORM_KEY = "devForceMacPlatform";
-const FORCE_LANG_STORAGE_KEY = "forceLang";
-const FORCE_LANGS = ["en", "ja", "ko", "zh_CN", "zh_TW", "es", "pt_BR", "fr", "de", "it", "ru",
-  "hi", "id", "vi", "th", "tr", "ar", "nl", "pl", "uk"];
 const OTHER_EXTENSIONS_URL = "https://chromewebstore.google.com/search/(by%20marusin)?hl=ja&authuser=0";
 const CONTENT_SCRIPT_FILE = "content.js";
-
-function sanitizeEnabled(enabled) {
-  if (enabled === true || enabled === false) return enabled;
-  if (enabled === "true") return true;
-  if (enabled === "false") return false;
-  return true;
-}
-
-function sanitizeMode(mode) {
-  return mode === "ctrl" ||
-    mode === "cmd" ||
-    mode === "both" ||
-    mode === "combo" ||
-    mode === "shiftCmd"
-    ? mode
-    : "shift";
-}
-
-function sanitizeModeForPlatform(mode, isMac) {
-  const sanitized = sanitizeMode(mode);
-  if (!isMac && (sanitized === "cmd" || sanitized === "shiftCmd")) {
-    return "shift";
-  }
-  return sanitized;
-}
 
 const toggle = document.getElementById("toggle");
 const modeOptions = document.getElementById("mode-options");
@@ -49,31 +16,6 @@ const languageSelect = document.getElementById("language-select");
 const i18nElements = document.querySelectorAll("[data-i18n]");
 let isMacPlatform = false;
 let currentForcedMessages = null;
-
-function getForcedLang() {
-  const forcedLang = localStorage.getItem(FORCE_LANG_STORAGE_KEY);
-  return FORCE_LANGS.includes(forcedLang) ? forcedLang : null;
-}
-
-async function loadForcedMessages(forceLang) {
-  if (!forceLang) return null;
-
-  try {
-    const response = await fetch(chrome.runtime.getURL(`_locales/${forceLang}/messages.json`));
-    if (!response.ok) return null;
-    return await response.json();
-  } catch {
-    return null;
-  }
-}
-
-function getMessage(key, forcedMessages) {
-  const forcedMessage = forcedMessages?.[key]?.message;
-  if (typeof forcedMessage === "string" && forcedMessage.length > 0) {
-    return forcedMessage;
-  }
-  return chrome.i18n.getMessage(key);
-}
 
 function applyPopupTexts(forcedMessages, forceLang) {
   const lang = (forcedMessages ? forceLang : chrome.i18n.getUILanguage()).replaceAll("_", "-");
@@ -122,26 +64,6 @@ function applyPopupTexts(forcedMessages, forceLang) {
   });
 }
 
-function getModeOptionConfigs(isMac) {
-  const baseOptions = [
-    { value: "shift", labelKey: "modeShift" },
-    { value: "ctrl", labelKey: "modeCtrl" },
-    { value: "both", labelKey: "modeBoth" },
-    { value: "combo", labelKey: "modeCombo" }
-  ];
-
-  if (!isMac) return baseOptions;
-
-  return [
-    { value: "shift", labelKey: "modeShift" },
-    { value: "ctrl", labelKey: "modeCtrl" },
-    { value: "cmd", labelKey: "modeCmd" },
-    { value: "both", labelKey: "modeBothMac" },
-    { value: "combo", labelKey: "modeCombo" },
-    { value: "shiftCmd", labelKey: "modeShiftCmd" }
-  ];
-}
-
 function renderModeOptions(isMac, selectedMode, forcedMessages) {
   if (!modeOptions) return;
 
@@ -163,47 +85,6 @@ function renderModeOptions(isMac, selectedMode, forcedMessages) {
     label.append(radio, " ", text);
     modeOptions.append(label);
   }
-}
-
-function inferMacFromNavigator() {
-  const nav = globalThis.navigator;
-  const hintsPlatform = nav?.userAgentData?.platform?.trim();
-  if (hintsPlatform) return /^(macOS|Mac OS|Mac)$/i.test(hintsPlatform);
-  return /^(MacIntel|MacPPC|Mac68K|Mac)$/i.test(nav?.platform?.trim() ?? "");
-}
-
-function getIsMacPlatform() {
-  return new Promise((resolve) => {
-    const fallback = inferMacFromNavigator();
-    const runtime = globalThis.chrome?.runtime;
-    // The content script's runtime API does not expose getPlatformInfo in Chrome.
-    if (typeof runtime?.getPlatformInfo !== "function") {
-      resolve(fallback);
-      return;
-    }
-
-    try {
-      runtime.getPlatformInfo((info) => {
-        resolve(runtime.lastError || !info?.os ? fallback : info.os === "mac");
-      });
-    } catch {
-      resolve(fallback);
-    }
-  });
-}
-
-function getDevForceMacPlatform() {
-  return new Promise((resolve) => {
-    chrome.storage.local.get({ [DEV_FORCE_MAC_PLATFORM_KEY]: false }, (stored) => {
-      resolve(stored[DEV_FORCE_MAC_PLATFORM_KEY] === true);
-    });
-  });
-}
-
-async function resolveIsMacPlatform() {
-  const devForceMacPlatform = await getDevForceMacPlatform();
-  if (devForceMacPlatform) return true;
-  return getIsMacPlatform();
 }
 
 function setupLanguageSelect(forceLang) {
@@ -281,21 +162,11 @@ async function initializePopup() {
   setupOtherExtensionsLink();
   applyPopupTexts(forcedMessages, forceLang);
 
-  chrome.storage.local.get(DEFAULT_SETTINGS, (stored) => {
-    const mode = sanitizeModeForPlatform(stored.mode, isMac);
-    const settings = {
-      enabled: sanitizeEnabled(stored.enabled),
-      mode
-    };
-
-    toggle.checked = settings.enabled;
-    renderModeOptions(isMac, settings.mode, forcedMessages);
-
-    chrome.storage.local.set(settings);
-  });
+  modeOptions.replaceChildren();
+  await refreshPopupSettings();
+  toggle.disabled = false;
 }
 
-initializePopup();
 
 toggle.addEventListener("change", () => {
   chrome.storage.local.set({ enabled: sanitizeEnabled(toggle.checked) });
@@ -311,15 +182,28 @@ if (modeOptions) {
   });
 }
 
-chrome.storage.onChanged.addListener((changes, areaName) => {
-  if (areaName !== "local") return;
-  if (!changes[DEV_FORCE_MAC_PLATFORM_KEY]) return;
-
-  resolveIsMacPlatform().then((nextIsMacPlatform) => {
-    isMacPlatform = nextIsMacPlatform;
-    chrome.storage.local.get(DEFAULT_SETTINGS, (stored) => {
-      const mode = sanitizeModeForPlatform(stored.mode, isMacPlatform);
-      renderModeOptions(isMacPlatform, mode, currentForcedMessages);
-    });
-  });
+let popupRefreshRevision = 0;
+async function refreshPopupSettings() {
+  const revision = ++popupRefreshRevision;
+  const [stored, isMac] = await Promise.all([
+    chrome.storage.local.get(DEFAULT_SETTINGS), resolveIsMacPlatform()
+  ]);
+  if (revision !== popupRefreshRevision) return;
+  const mode = sanitizeModeForPlatform(stored.mode,isMac);
+  toggle.checked = sanitizeEnabled(stored.enabled);
+  if (isMac !== isMacPlatform || !modeOptions.querySelector('input')) {
+    isMacPlatform = isMac;
+    renderModeOptions(isMac,mode,currentForcedMessages);
+  } else {
+    for (const radio of modeOptions.querySelectorAll('input')) radio.checked = radio.value === mode;
+  }
+}
+chrome.storage.onChanged.addListener((changes,areaName) => {
+  if(areaName === "local" && (changes.enabled || changes.mode || changes[DEV_FORCE_MAC_PLATFORM_KEY])) refreshPopupSettings();
 });
+window.addEventListener("storage",event => {
+  if(event.key === FORCE_LANG_STORAGE_KEY || event.key === null) window.location.reload();
+});
+
+toggle.disabled = true;
+initializePopup();

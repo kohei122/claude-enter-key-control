@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "Use Enter for new lines in Claude, prevent accidental sends, and choose your preferred shortcut to send messages."
+    "message": "Use Enter for new lines in Claude and avoid accidental sends. Choose how to send: Shift+Enter, Ctrl+Enter, ⌘+Enter, and more."
   },
   "enableEnterControl": {
     "message": "Enable Enter control"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "Auto"
+  },
+  "welcomeFeatureA": {
+    "message": "Press Enter for a new line."
+  },
+  "welcomeFeatureB": {
+    "message": "Send with the keys you choose."
+  },
+  "welcomeThanks": {
+    "message": "Thanks for installing! You can change the send shortcut anytime."
+  },
+  "welcomeReload": {
+    "message": "Reload any AI pages that are already open."
+  },
+  "welcomeNewLine": {
+    "message": "New line"
+  },
+  "welcomeSend": {
+    "message": "Send"
+  },
+  "welcomeTry": {
+    "message": "Try the keys here"
+  },
+  "welcomePlaceholder": {
+    "message": "Type here and press Enter for a new line."
+  },
+  "welcomePractice": {
+    "message": "Practice only. Nothing you type here is sent or saved."
+  },
+  "welcomeNewLineOkay": {
+    "message": "New line added. Now try your send shortcut."
+  },
+  "welcomeMatched": {
+    "message": "Send shortcut recognized. Nothing was sent."
+  },
+  "welcomeWrongKey": {
+    "message": "Try the send shortcut shown above."
+  },
+  "welcomeSettings": {
+    "message": "Settings"
+  },
+  "settingsGuide": {
+    "message": "Settings and guide"
+  },
+  "rateTitle": {
+    "message": "Rate this extension"
+  },
+  "serviceError": {
+    "message": "Could not update settings. Please try again."
+  },
+  "welcomeInstalled": {
+    "message": "Installation complete"
+  },
+  "welcomePinTitle": {
+    "message": "Pin to the toolbar"
+  },
+  "welcomeOptional": {
+    "message": "Optional"
+  },
+  "welcomePinDone": {
+    "message": "Pinned successfully!"
+  },
+  "welcomeMenuHint": {
+    "message": "Open the browser’s Extensions menu to access settings. In Edge, use ⋯ → Extensions if the icon is hidden."
+  },
+  "welcomePinHint": {
+    "message": "Select the pin or show-in-toolbar icon next to the extension."
+  },
+  "welcomeReady": {
+    "message": "You're ready!"
+  },
+  "welcomeDone": {
+    "message": "Complete"
+  },
+  "welcomePending": {
+    "message": "Not complete"
+  },
+  "welcomePracticeDone": {
+    "message": "Both keys tested successfully!"
+  },
+  "welcomeTypeFirst": {
+    "message": "Type something before trying the send key."
+  },
+  "welcomeOffPractice": {
+    "message": "The extension is off. Turn it back on from the extension popup."
+  },
+  "welcomeOther": {
+    "message": "View other extensions"
   }
 }

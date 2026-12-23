@@ -19,8 +19,8 @@ const test = base.extend({
       await fs.mkdir(extensionPath);
       // Copy the shipping code and assets verbatim. No copied/reimplemented extension logic.
       const manifest = JSON.parse(await fs.readFile(path.join(repo, 'manifest.json'), 'utf8'));
-      expect(manifest.background).toBeUndefined();
-      for (const name of ['content.js', 'popup.js', 'popup.html',
+      expect(manifest.background.service_worker).toBe("service_worker.js");
+      for (const name of ['content.js', 'popup.js', 'popup.html', 'settings.js',
         'icon16.png', 'icon48.png', 'icon128.png', '_locales']) {
         await fs.cp(path.join(repo, name), path.join(extensionPath, name), { recursive: true });
       }
@@ -28,7 +28,7 @@ const test = base.extend({
         script.matches = ['http://127.0.0.1/*'];
       }
       // Test-only bootstrap gives access to the actual extension's chrome.storage.
-      // Production has no service worker; this worker has no keyboard/DOM/send logic.
+      // Replace production onboarding worker only for the isolated DOM fixtures; no keyboard/DOM/send logic.
       manifest.background = { service_worker: 'test-bootstrap.js' };
       await fs.writeFile(path.join(extensionPath, 'test-bootstrap.js'),
         'chrome.runtime.onInstalled.addListener(() => {});\n');

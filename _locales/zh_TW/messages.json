@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "在 Claude 中使用 Enter 鍵換行，防止誤送訊息，並選擇自己喜歡的快捷鍵來傳送訊息。"
+    "message": "在 Claude 中按 Enter 鍵換行，避免誤傳。可選擇 Shift+Enter、Ctrl+Enter、⌘+Enter 等快捷鍵傳送訊息。"
   },
   "enableEnterControl": {
     "message": "啟用 Enter 控制"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "自動"
+  },
+  "welcomeFeatureA": {
+    "message": "按 Enter 鍵換行。"
+  },
+  "welcomeFeatureB": {
+    "message": "用您選定的快速鍵傳送。"
+  },
+  "welcomeThanks": {
+    "message": "感謝安裝！您可以隨時變更傳送快速鍵。"
+  },
+  "welcomeReload": {
+    "message": "請重新載入已開啟的 AI 頁面。"
+  },
+  "welcomeNewLine": {
+    "message": "換行"
+  },
+  "welcomeSend": {
+    "message": "傳送"
+  },
+  "welcomeTry": {
+    "message": "在這裡試用按鍵"
+  },
+  "welcomePlaceholder": {
+    "message": "在這裡輸入文字，然後按 Enter 鍵換行。"
+  },
+  "welcomePractice": {
+    "message": "僅供練習。輸入內容不會傳送或儲存。"
+  },
+  "welcomeNewLineOkay": {
+    "message": "已換行。現在試試傳送快速鍵。"
+  },
+  "welcomeMatched": {
+    "message": "已辨識傳送快速鍵。未傳送任何內容。"
+  },
+  "welcomeWrongKey": {
+    "message": "試試上方顯示的傳送快速鍵。"
+  },
+  "welcomeSettings": {
+    "message": "設定"
+  },
+  "settingsGuide": {
+    "message": "設定與使用指南"
+  },
+  "rateTitle": {
+    "message": "為這個擴充功能評分"
+  },
+  "serviceError": {
+    "message": "無法更新設定，請再試一次。"
+  },
+  "welcomeInstalled": {
+    "message": "安裝完成"
+  },
+  "welcomePinTitle": {
+    "message": "釘選至工具列"
+  },
+  "welcomeOptional": {
+    "message": "選用"
+  },
+  "welcomePinDone": {
+    "message": "已成功釘選！"
+  },
+  "welcomeMenuHint": {
+    "message": "從瀏覽器的擴充功能選單開啟設定。Edge 中若未顯示圖示，請開啟 ⋯ → 擴充功能。"
+  },
+  "welcomePinHint": {
+    "message": "點擊擴充功能旁的釘選或在工具列顯示圖示。"
+  },
+  "welcomeReady": {
+    "message": "準備就緒！"
+  },
+  "welcomeDone": {
+    "message": "已完成"
+  },
+  "welcomePending": {
+    "message": "尚未完成"
+  },
+  "welcomePracticeDone": {
+    "message": "換行與傳送鍵均已測試成功！"
+  },
+  "welcomeTypeFirst": {
+    "message": "請先輸入內容，再測試傳送鍵。"
+  },
+  "welcomeOffPractice": {
+    "message": "擴充功能已關閉。您可以在擴充功能的彈出視窗重新開啟。"
+  },
+  "welcomeOther": {
+    "message": "查看其他擴充功能"
   }
 }

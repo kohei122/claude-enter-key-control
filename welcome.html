@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Claude Enter Key Control</title><link rel="stylesheet" href="welcome.css"></head>
+<body>
+<header><div class="bar"><a data-link="landing" target="_blank" rel="noopener noreferrer"><img class="brand" src="welcome-logo-horizontal.webp" alt="marusin tools"></a><span id="app-version" dir="ltr"></span></div></header>
+<main>
+<section class="guide">
+  <div class="product"><img src="icon128.png" alt=""><span>Claude Enter Key Control</span></div>
+  <h1><em data-i18n="welcomeFeatureA"></em><br><span data-i18n="welcomeFeatureB"></span></h1>
+  <p class="intro" data-i18n="welcomeThanks"></p>
+  <ol class="steps">
+    <li class="step done" id="install-step"><span class="check" role="img" aria-hidden="true">✓</span><h2 data-i18n="welcomeInstalled"></h2><p data-i18n="welcomeReload"></p></li>
+    <li class="step" id="pin-step"><span class="check" role="img" aria-hidden="true"></span><h2><span data-i18n="welcomePinTitle"></span> <small class="optional" data-i18n="welcomeOptional"></small></h2>
+      <p id="pin-complete" data-i18n="welcomePinDone" role="status" hidden></p>
+      <p data-i18n="welcomeMenuHint"></p>
+      <div id="pin-instructions">
+        <div class="diagram" aria-hidden="true" dir="ltr">
+          <div class="browser-strip"><span class="address"><svg class="address-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="5.5"/><path d="m14 14 5 5M8.4 10h3.2"/></svg><svg class="address-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3 2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17.5l-5.7 3.1 1.1-6.4-4.6-4.5 6.4-.9Z"/></svg></span><svg class="puzzle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6.5h4.5V5a2.5 2.5 0 0 1 5 0v1.5H19v5h1a2.5 2.5 0 0 1 0 5h-1V21H5v-4.5h.7a2.5 2.5 0 0 0 0-5H5Z"/></svg><svg class="cursor" viewBox="0 0 25 30"><path d="m3 2 17 14-8 1 4 8-4 2-4-9-5 5Z" fill="white" stroke="#31485d" stroke-width="1.5"/></svg></div>
+          <svg class="arrow" viewBox="0 0 36 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M2 12h30M24 4l8 8-8 8"/></svg>
+          <div class="extension-menu"><div class="menu-header"></div><div class="menu-row"><img src="icon48.png" alt=""><span class="menu-lines"></span><svg class="pin chrome-only" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 4h12v3l-3 3v6l4 3H7l4-3v-6L8 7zM14 19v7"/></svg><svg class="pin edge-only" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 14s5-8 12-8 12 8 12 8-5 8-12 8S2 14 2 14Z"/><circle cx="14" cy="14" r="3"/><path d="m4 24 20-20"/></svg></div><div class="menu-placeholder"></div></div>
+        </div>
+        <p class="caption" data-i18n="welcomePinHint"></p>
+      </div>
+    </li>
+    <li class="step" id="practice-step"><span class="check" role="img" aria-hidden="true"></span><h2 data-i18n="welcomeTry"></h2>
+      <div class="trial">
+        <div class="line"><span data-i18n="welcomeNewLine"></span><kbd dir="ltr">Enter ↵</kbd></div>
+        <div class="line"><span data-i18n="welcomeSend"></span><strong id="keys" dir="ltr"></strong></div>
+        <textarea id="demo" rows="3" autocomplete="off" spellcheck="false" data-i18n-label="welcomeTry" data-i18n-placeholder="welcomePlaceholder" disabled></textarea>
+        <small data-i18n="welcomePractice"></small>
+        <p id="feedback" role="status" hidden></p>
+      </div>
+    </li>
+  </ol>
+  <p class="celebration" id="complete" role="status" hidden><span aria-hidden="true">🎉</span> <strong data-i18n="welcomeReady"></strong></p>
+</section>
+<section class="card" aria-labelledby="settings-title"><h2 id="settings-title" data-i18n="welcomeSettings"></h2>
+  <fieldset><legend data-i18n="sendKey"></legend><div id="mode-options"></div></fieldset>
+  <hr><div class="row"><label for="language-select" data-i18n="languageSetting"></label><select id="language-select" aria-label="Language" disabled></select></div>
+  <hr><div class="links"><a data-link="help" target="_blank" rel="noopener noreferrer"><span data-i18n="settingsGuide"></span><span aria-hidden="true">↗</span></a><a data-link="rating" target="_blank" rel="noopener noreferrer"><span>☆ <span data-i18n="rateTitle"></span></span><span aria-hidden="true">↗</span></a></div>
+  <p id="settings-error" role="alert" data-i18n="serviceError" hidden></p>
+</section>
+</main>
+<footer><a data-link="landing" target="_blank" rel="noopener noreferrer"><img src="welcome-logo-footer.webp" alt="marusin tools"></a><a data-link="landing" target="_blank" rel="noopener noreferrer"><span data-i18n="welcomeOther"></span> ↗</a></footer>
+<script src="settings.js"></script><script src="welcome.js"></script>
+</body></html>

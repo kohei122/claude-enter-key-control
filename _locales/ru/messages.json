@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "Используйте Enter для переноса строки в Claude, избегайте случайной отправки и выберите удобное сочетание для отправки."
+    "message": "Enter для новой строки в Claude без случайной отправки. Отправляйте удобным сочетанием: Shift+Enter, Ctrl+Enter или ⌘+Enter."
   },
   "enableEnterControl": {
     "message": "Включить управление клавишей Enter"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "Автоматически"
+  },
+  "welcomeFeatureA": {
+    "message": "Нажмите Enter для новой строки."
+  },
+  "welcomeFeatureB": {
+    "message": "Отправляйте выбранным сочетанием клавиш."
+  },
+  "welcomeThanks": {
+    "message": "Спасибо за установку! Сочетание для отправки можно изменить в любое время."
+  },
+  "welcomeReload": {
+    "message": "Обновите уже открытые страницы ИИ."
+  },
+  "welcomeNewLine": {
+    "message": "Новая строка"
+  },
+  "welcomeSend": {
+    "message": "Отправить"
+  },
+  "welcomeTry": {
+    "message": "Попробуйте клавиши здесь"
+  },
+  "welcomePlaceholder": {
+    "message": "Введите текст и нажмите Enter для новой строки."
+  },
+  "welcomePractice": {
+    "message": "Только для тренировки. Введённый текст не отправляется и не сохраняется."
+  },
+  "welcomeNewLineOkay": {
+    "message": "Новая строка добавлена. Теперь попробуйте сочетание для отправки."
+  },
+  "welcomeMatched": {
+    "message": "Сочетание для отправки распознано. Ничего не отправлено."
+  },
+  "welcomeWrongKey": {
+    "message": "Попробуйте указанное выше сочетание для отправки."
+  },
+  "welcomeSettings": {
+    "message": "Настройки"
+  },
+  "settingsGuide": {
+    "message": "Настройки и справка"
+  },
+  "rateTitle": {
+    "message": "Оценить расширение"
+  },
+  "serviceError": {
+    "message": "Не удалось изменить настройки. Попробуйте ещё раз."
+  },
+  "welcomeInstalled": {
+    "message": "Установка завершена"
+  },
+  "welcomePinTitle": {
+    "message": "Закрепить на панели инструментов"
+  },
+  "welcomeOptional": {
+    "message": "Необязательно"
+  },
+  "welcomePinDone": {
+    "message": "Расширение закреплено!"
+  },
+  "welcomeMenuHint": {
+    "message": "Откройте меню расширений браузера для доступа к настройкам. Если значок в Edge скрыт, выберите ⋯ → Расширения."
+  },
+  "welcomePinHint": {
+    "message": "Нажмите значок закрепления или показа на панели рядом с расширением."
+  },
+  "welcomeReady": {
+    "message": "Всё готово!"
+  },
+  "welcomeDone": {
+    "message": "Выполнено"
+  },
+  "welcomePending": {
+    "message": "Не выполнено"
+  },
+  "welcomePracticeDone": {
+    "message": "Оба действия успешно проверены!"
+  },
+  "welcomeTypeFirst": {
+    "message": "Введите текст перед проверкой сочетания для отправки."
+  },
+  "welcomeOffPractice": {
+    "message": "Расширение выключено. Его можно включить в панели расширения."
+  },
+  "welcomeOther": {
+    "message": "Другие расширения"
   }
 }

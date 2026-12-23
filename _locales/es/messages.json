@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "Usa Enter para saltos de línea en Claude, evita envíos accidentales y elige tu atajo preferido para enviar mensajes."
+    "message": "Usa Enter para saltos de línea en Claude y evita envíos por error. Elige el atajo: Shift+Enter, Ctrl+Enter, ⌘+Enter y más."
   },
   "enableEnterControl": {
     "message": "Activar control de Enter"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "Automático"
+  },
+  "welcomeFeatureA": {
+    "message": "Pulsa Enter para insertar un salto de línea."
+  },
+  "welcomeFeatureB": {
+    "message": "Envía con las teclas que prefieras."
+  },
+  "welcomeThanks": {
+    "message": "¡Gracias por instalarla! Puedes cambiar el atajo de envío en cualquier momento."
+  },
+  "welcomeReload": {
+    "message": "Recarga las páginas de IA que ya estén abiertas."
+  },
+  "welcomeNewLine": {
+    "message": "Salto de línea"
+  },
+  "welcomeSend": {
+    "message": "Enviar"
+  },
+  "welcomeTry": {
+    "message": "Prueba las teclas aquí"
+  },
+  "welcomePlaceholder": {
+    "message": "Escribe aquí y pulsa Enter para insertar un salto de línea."
+  },
+  "welcomePractice": {
+    "message": "Solo para practicar. Lo que escribas no se envía ni se guarda."
+  },
+  "welcomeNewLineOkay": {
+    "message": "Salto de línea añadido. Ahora prueba el atajo de envío."
+  },
+  "welcomeMatched": {
+    "message": "Se detectó el atajo de envío. No se envió nada."
+  },
+  "welcomeWrongKey": {
+    "message": "Prueba el atajo de envío que aparece arriba."
+  },
+  "welcomeSettings": {
+    "message": "Configuración"
+  },
+  "settingsGuide": {
+    "message": "Configuración y guía"
+  },
+  "rateTitle": {
+    "message": "Valorar esta extensión"
+  },
+  "serviceError": {
+    "message": "No se pudo actualizar la configuración. Inténtalo de nuevo."
+  },
+  "welcomeInstalled": {
+    "message": "Instalación completada"
+  },
+  "welcomePinTitle": {
+    "message": "Fijar en la barra de herramientas"
+  },
+  "welcomeOptional": {
+    "message": "Opcional"
+  },
+  "welcomePinDone": {
+    "message": "¡Se ha fijado correctamente!"
+  },
+  "welcomeMenuHint": {
+    "message": "Abre el menú de extensiones del navegador para acceder a los ajustes. En Edge, si no ves el icono, usa ⋯ → Extensiones."
+  },
+  "welcomePinHint": {
+    "message": "Pulsa el icono de fijar o mostrar en la barra junto a la extensión."
+  },
+  "welcomeReady": {
+    "message": "¡Todo listo!"
+  },
+  "welcomeDone": {
+    "message": "Completado"
+  },
+  "welcomePending": {
+    "message": "Sin completar"
+  },
+  "welcomePracticeDone": {
+    "message": "¡Has probado ambas operaciones!"
+  },
+  "welcomeTypeFirst": {
+    "message": "Escribe algo antes de probar la tecla de envío."
+  },
+  "welcomeOffPractice": {
+    "message": "La extensión está desactivada. Vuelve a activarla desde su panel."
+  },
+  "welcomeOther": {
+    "message": "Ver otras extensiones"
   }
 }

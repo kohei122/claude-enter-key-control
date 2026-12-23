@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "Usa Invio per andare a capo in Claude, evita invii accidentali e scegli la tua scorciatoia per inviare i messaggi."
+    "message": "Invio va a capo in Claude ed evita invii accidentali. Scegli la scorciatoia: Maiusc+Invio, Ctrl+Invio, ⌘+Invio e altre."
   },
   "enableEnterControl": {
     "message": "Attiva il controllo del tasto Invio"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "Automatico"
+  },
+  "welcomeFeatureA": {
+    "message": "Premi Invio per andare a capo."
+  },
+  "welcomeFeatureB": {
+    "message": "Invia con la combinazione di tasti che preferisci."
+  },
+  "welcomeThanks": {
+    "message": "Grazie per l’installazione! Puoi cambiare la scorciatoia di invio quando vuoi."
+  },
+  "welcomeReload": {
+    "message": "Ricarica le pagine di IA già aperte."
+  },
+  "welcomeNewLine": {
+    "message": "A capo"
+  },
+  "welcomeSend": {
+    "message": "Invia"
+  },
+  "welcomeTry": {
+    "message": "Prova qui i tasti"
+  },
+  "welcomePlaceholder": {
+    "message": "Scrivi qui e premi Invio per andare a capo."
+  },
+  "welcomePractice": {
+    "message": "Solo per esercitarsi. Ciò che scrivi non viene inviato né salvato."
+  },
+  "welcomeNewLineOkay": {
+    "message": "A capo inserito. Ora prova la scorciatoia di invio."
+  },
+  "welcomeMatched": {
+    "message": "Scorciatoia di invio riconosciuta. Non è stato inviato nulla."
+  },
+  "welcomeWrongKey": {
+    "message": "Prova la scorciatoia di invio indicata sopra."
+  },
+  "welcomeSettings": {
+    "message": "Impostazioni"
+  },
+  "settingsGuide": {
+    "message": "Impostazioni e guida"
+  },
+  "rateTitle": {
+    "message": "Valuta questa estensione"
+  },
+  "serviceError": {
+    "message": "Impossibile modificare le impostazioni. Riprova."
+  },
+  "welcomeInstalled": {
+    "message": "Installazione completata"
+  },
+  "welcomePinTitle": {
+    "message": "Fissa alla barra degli strumenti"
+  },
+  "welcomeOptional": {
+    "message": "Facoltativo"
+  },
+  "welcomePinDone": {
+    "message": "Estensione fissata!"
+  },
+  "welcomeMenuHint": {
+    "message": "Apri il menu delle estensioni del browser per accedere alle impostazioni. In Edge, se l’icona è nascosta, usa ⋯ → Estensioni."
+  },
+  "welcomePinHint": {
+    "message": "Fai clic sull’icona per fissare o mostrare nella barra accanto all’estensione."
+  },
+  "welcomeReady": {
+    "message": "Tutto pronto!"
+  },
+  "welcomeDone": {
+    "message": "Completato"
+  },
+  "welcomePending": {
+    "message": "Non completato"
+  },
+  "welcomePracticeDone": {
+    "message": "Hai provato entrambe le operazioni!"
+  },
+  "welcomeTypeFirst": {
+    "message": "Scrivi qualcosa prima di provare il tasto di invio."
+  },
+  "welcomeOffPractice": {
+    "message": "L’estensione è disattivata. Riattivala dal suo pannello."
+  },
+  "welcomeOther": {
+    "message": "Vedi altre estensioni"
   }
 }

@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "Mit der Eingabetaste in Claude eine neue Zeile beginnen, versehentliches Senden vermeiden und ein Tastenkürzel zum Senden wählen."
+    "message": "Enter für Zeilenumbrüche in Claude statt versehentlichem Senden. Senden z. B. per Shift+Enter, Strg+Enter oder ⌘+Enter."
   },
   "enableEnterControl": {
     "message": "Steuerung der Eingabetaste aktivieren"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "Automatisch"
+  },
+  "welcomeFeatureA": {
+    "message": "Drücken Sie die Eingabetaste für eine neue Zeile."
+  },
+  "welcomeFeatureB": {
+    "message": "Senden Sie mit Ihrer gewählten Tastenkombination."
+  },
+  "welcomeThanks": {
+    "message": "Danke für die Installation! Sie können das Tastenkürzel zum Senden jederzeit ändern."
+  },
+  "welcomeReload": {
+    "message": "Laden Sie bereits geöffnete KI-Seiten neu."
+  },
+  "welcomeNewLine": {
+    "message": "Neue Zeile"
+  },
+  "welcomeSend": {
+    "message": "Senden"
+  },
+  "welcomeTry": {
+    "message": "Tasten hier ausprobieren"
+  },
+  "welcomePlaceholder": {
+    "message": "Geben Sie hier Text ein und drücken Sie für eine neue Zeile die Eingabetaste."
+  },
+  "welcomePractice": {
+    "message": "Nur zum Üben. Ihre Eingaben werden nicht gesendet oder gespeichert."
+  },
+  "welcomeNewLineOkay": {
+    "message": "Zeilenumbruch eingefügt. Probieren Sie jetzt das Tastenkürzel zum Senden."
+  },
+  "welcomeMatched": {
+    "message": "Tastenkürzel zum Senden erkannt. Es wurde nichts gesendet."
+  },
+  "welcomeWrongKey": {
+    "message": "Probieren Sie das oben angezeigte Tastenkürzel zum Senden."
+  },
+  "welcomeSettings": {
+    "message": "Einstellungen"
+  },
+  "settingsGuide": {
+    "message": "Einstellungen und Anleitung"
+  },
+  "rateTitle": {
+    "message": "Diese Erweiterung bewerten"
+  },
+  "serviceError": {
+    "message": "Die Einstellungen konnten nicht geändert werden. Bitte erneut versuchen."
+  },
+  "welcomeInstalled": {
+    "message": "Installation abgeschlossen"
+  },
+  "welcomePinTitle": {
+    "message": "An die Symbolleiste anheften"
+  },
+  "welcomeOptional": {
+    "message": "Optional"
+  },
+  "welcomePinDone": {
+    "message": "Erfolgreich angeheftet!"
+  },
+  "welcomeMenuHint": {
+    "message": "Öffnen Sie das Erweiterungsmenü des Browsers für die Einstellungen. Ist das Symbol in Edge ausgeblendet, nutzen Sie ⋯ → Erweiterungen."
+  },
+  "welcomePinHint": {
+    "message": "Wählen Sie das Symbol zum Anheften oder Anzeigen in der Symbolleiste neben der Erweiterung."
+  },
+  "welcomeReady": {
+    "message": "Alles bereit!"
+  },
+  "welcomeDone": {
+    "message": "Abgeschlossen"
+  },
+  "welcomePending": {
+    "message": "Nicht abgeschlossen"
+  },
+  "welcomePracticeDone": {
+    "message": "Beide Tastenkombinationen erfolgreich getestet!"
+  },
+  "welcomeTypeFirst": {
+    "message": "Geben Sie Text ein, bevor Sie die Sendetaste testen."
+  },
+  "welcomeOffPractice": {
+    "message": "Die Erweiterung ist ausgeschaltet. Schalten Sie sie im Erweiterungsmenü wieder ein."
+  },
+  "welcomeOther": {
+    "message": "Weitere Erweiterungen ansehen"
   }
 }

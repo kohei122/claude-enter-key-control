@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "Claude में नई पंक्ति के लिए Enter दबाएँ। गलती से संदेश भेजने से बचें और भेजने के लिए अपना शॉर्टकट चुनें।"
+    "message": "Claude में Enter से नई पंक्ति बनाएं और गलती से संदेश भेजने से बचें। Shift+Enter, Ctrl+Enter, ⌘+Enter आदि से भेजने का तरीका चुनें।"
   },
   "enableEnterControl": {
     "message": "Enter कुंजी का नियंत्रण चालू करें"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "अपने आप"
+  },
+  "welcomeFeatureA": {
+    "message": "नई पंक्ति के लिए Enter दबाएँ।"
+  },
+  "welcomeFeatureB": {
+    "message": "अपनी पसंद की कुंजियों से भेजें।"
+  },
+  "welcomeThanks": {
+    "message": "इंस्टॉल करने के लिए धन्यवाद! भेजने का शॉर्टकट कभी भी बदल सकते हैं।"
+  },
+  "welcomeReload": {
+    "message": "पहले से खुले AI पेजों को फिर से लोड करें।"
+  },
+  "welcomeNewLine": {
+    "message": "नई पंक्ति"
+  },
+  "welcomeSend": {
+    "message": "भेजें"
+  },
+  "welcomeTry": {
+    "message": "यहाँ कुंजियाँ आज़माएँ"
+  },
+  "welcomePlaceholder": {
+    "message": "यहाँ लिखें और नई पंक्ति के लिए Enter दबाएँ।"
+  },
+  "welcomePractice": {
+    "message": "सिर्फ़ अभ्यास के लिए। यहाँ लिखा कुछ भी भेजा या सेव नहीं होता।"
+  },
+  "welcomeNewLineOkay": {
+    "message": "नई पंक्ति जुड़ गई। अब भेजने का शॉर्टकट आज़माएँ।"
+  },
+  "welcomeMatched": {
+    "message": "भेजने का शॉर्टकट पहचान लिया गया। कुछ भी नहीं भेजा गया।"
+  },
+  "welcomeWrongKey": {
+    "message": "ऊपर दिखाया गया भेजने का शॉर्टकट आज़माएँ।"
+  },
+  "welcomeSettings": {
+    "message": "सेटिंग"
+  },
+  "settingsGuide": {
+    "message": "सेटिंग और गाइड"
+  },
+  "rateTitle": {
+    "message": "इस एक्सटेंशन को रेट करें"
+  },
+  "serviceError": {
+    "message": "सेटिंग नहीं बदल सकी। फिर से कोशिश करें।"
+  },
+  "welcomeInstalled": {
+    "message": "इंस्टॉलेशन पूरा हुआ"
+  },
+  "welcomePinTitle": {
+    "message": "टूलबार पर पिन करें"
+  },
+  "welcomeOptional": {
+    "message": "वैकल्पिक"
+  },
+  "welcomePinDone": {
+    "message": "पिन हो गया!"
+  },
+  "welcomeMenuHint": {
+    "message": "सेटिंग खोलने के लिए ब्राउज़र का एक्सटेंशन मेनू खोलें। Edge में आइकन छिपा हो तो ⋯ → Extensions चुनें।"
+  },
+  "welcomePinHint": {
+    "message": "एक्सटेंशन के पास पिन या टूलबार में दिखाने वाले आइकन पर क्लिक करें।"
+  },
+  "welcomeReady": {
+    "message": "सब तैयार है!"
+  },
+  "welcomeDone": {
+    "message": "पूरा"
+  },
+  "welcomePending": {
+    "message": "अधूरा"
+  },
+  "welcomePracticeDone": {
+    "message": "दोनों क्रियाओं का सफल परीक्षण हुआ!"
+  },
+  "welcomeTypeFirst": {
+    "message": "भेजने की कुंजी आज़माने से पहले कुछ लिखें।"
+  },
+  "welcomeOffPractice": {
+    "message": "एक्सटेंशन बंद है। इसे एक्सटेंशन पॉप-अप से फिर चालू करें।"
+  },
+  "welcomeOther": {
+    "message": "अन्य एक्सटेंशन देखें"
   }
 }

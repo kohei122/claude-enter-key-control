@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "Dùng Enter để xuống dòng trong Claude, tránh gửi nhầm và chọn phím tắt để gửi tin nhắn."
+    "message": "Nhấn Enter để xuống dòng trong Claude, tránh gửi nhầm. Chọn phím tắt gửi theo ý thích: Shift+Enter, Ctrl+Enter hoặc ⌘+Enter."
   },
   "enableEnterControl": {
     "message": "Bật điều khiển phím Enter"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "Tự động"
+  },
+  "welcomeFeatureA": {
+    "message": "Nhấn Enter để xuống dòng."
+  },
+  "welcomeFeatureB": {
+    "message": "Gửi bằng phím bạn chọn."
+  },
+  "welcomeThanks": {
+    "message": "Cảm ơn bạn đã cài đặt! Bạn có thể đổi phím tắt gửi bất cứ lúc nào."
+  },
+  "welcomeReload": {
+    "message": "Tải lại các trang AI đang mở."
+  },
+  "welcomeNewLine": {
+    "message": "Xuống dòng"
+  },
+  "welcomeSend": {
+    "message": "Gửi"
+  },
+  "welcomeTry": {
+    "message": "Thử phím tại đây"
+  },
+  "welcomePlaceholder": {
+    "message": "Nhập vào đây rồi nhấn Enter để xuống dòng."
+  },
+  "welcomePractice": {
+    "message": "Chỉ để luyện tập. Nội dung nhập ở đây không được gửi hoặc lưu."
+  },
+  "welcomeNewLineOkay": {
+    "message": "Đã xuống dòng. Bây giờ hãy thử phím tắt gửi."
+  },
+  "welcomeMatched": {
+    "message": "Đã nhận diện phím tắt gửi. Không có nội dung nào được gửi."
+  },
+  "welcomeWrongKey": {
+    "message": "Thử phím tắt gửi hiển thị ở trên."
+  },
+  "welcomeSettings": {
+    "message": "Cài đặt"
+  },
+  "settingsGuide": {
+    "message": "Cài đặt và hướng dẫn"
+  },
+  "rateTitle": {
+    "message": "Đánh giá tiện ích"
+  },
+  "serviceError": {
+    "message": "Không thể thay đổi cài đặt. Hãy thử lại."
+  },
+  "welcomeInstalled": {
+    "message": "Đã cài đặt xong"
+  },
+  "welcomePinTitle": {
+    "message": "Ghim vào thanh công cụ"
+  },
+  "welcomeOptional": {
+    "message": "Tùy chọn"
+  },
+  "welcomePinDone": {
+    "message": "Đã ghim thành công!"
+  },
+  "welcomeMenuHint": {
+    "message": "Mở menu tiện ích của trình duyệt để truy cập cài đặt. Trong Edge, nếu biểu tượng bị ẩn, chọn ⋯ → Tiện ích mở rộng."
+  },
+  "welcomePinHint": {
+    "message": "Nhấp biểu tượng ghim hoặc hiển thị trên thanh công cụ cạnh tiện ích."
+  },
+  "welcomeReady": {
+    "message": "Đã sẵn sàng!"
+  },
+  "welcomeDone": {
+    "message": "Hoàn tất"
+  },
+  "welcomePending": {
+    "message": "Chưa hoàn tất"
+  },
+  "welcomePracticeDone": {
+    "message": "Đã thử thành công cả hai thao tác!"
+  },
+  "welcomeTypeFirst": {
+    "message": "Nhập nội dung trước khi thử phím gửi."
+  },
+  "welcomeOffPractice": {
+    "message": "Tiện ích đang tắt. Bạn có thể bật lại trong bảng điều khiển của tiện ích."
+  },
+  "welcomeOther": {
+    "message": "Xem tiện ích khác"
   }
 }

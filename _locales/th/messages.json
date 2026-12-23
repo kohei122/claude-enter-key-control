@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "ใช้ Enter เพื่อขึ้นบรรทัดใหม่ใน Claude ป้องกันการส่งโดยไม่ตั้งใจและเลือกคีย์ลัดสำหรับส่งข้อความ"
+    "message": "กด Enter เพื่อขึ้นบรรทัดใหม่ใน Claude และป้องกันการส่งโดยไม่ตั้งใจ เลือกคีย์ลัดส่งได้ เช่น Shift+Enter, Ctrl+Enter หรือ ⌘+Enter"
   },
   "enableEnterControl": {
     "message": "เปิดการควบคุมปุ่ม Enter"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "อัตโนมัติ"
+  },
+  "welcomeFeatureA": {
+    "message": "กด Enter เพื่อขึ้นบรรทัดใหม่"
+  },
+  "welcomeFeatureB": {
+    "message": "ส่งด้วยคีย์ที่คุณเลือก"
+  },
+  "welcomeThanks": {
+    "message": "ขอบคุณที่ติดตั้ง! คุณเปลี่ยนคีย์ลัดสำหรับส่งได้ทุกเมื่อ"
+  },
+  "welcomeReload": {
+    "message": "โหลดหน้า AI ที่เปิดอยู่ใหม่"
+  },
+  "welcomeNewLine": {
+    "message": "ขึ้นบรรทัดใหม่"
+  },
+  "welcomeSend": {
+    "message": "ส่ง"
+  },
+  "welcomeTry": {
+    "message": "ลองใช้คีย์ที่นี่"
+  },
+  "welcomePlaceholder": {
+    "message": "พิมพ์ที่นี่แล้วกด Enter เพื่อขึ้นบรรทัดใหม่"
+  },
+  "welcomePractice": {
+    "message": "สำหรับฝึกเท่านั้น ข้อความที่พิมพ์จะไม่ถูกส่งหรือบันทึก"
+  },
+  "welcomeNewLineOkay": {
+    "message": "ขึ้นบรรทัดใหม่แล้ว ลองใช้คีย์ลัดสำหรับส่งต่อได้เลย"
+  },
+  "welcomeMatched": {
+    "message": "ตรวจพบคีย์ลัดสำหรับส่งแล้ว ไม่มีการส่งข้อความ"
+  },
+  "welcomeWrongKey": {
+    "message": "ลองใช้คีย์ลัดสำหรับส่งที่แสดงด้านบน"
+  },
+  "welcomeSettings": {
+    "message": "การตั้งค่า"
+  },
+  "settingsGuide": {
+    "message": "การตั้งค่าและคู่มือ"
+  },
+  "rateTitle": {
+    "message": "ให้คะแนนส่วนขยายนี้"
+  },
+  "serviceError": {
+    "message": "เปลี่ยนการตั้งค่าไม่ได้ โปรดลองอีกครั้ง"
+  },
+  "welcomeInstalled": {
+    "message": "ติดตั้งเรียบร้อยแล้ว"
+  },
+  "welcomePinTitle": {
+    "message": "ปักหมุดบนแถบเครื่องมือ"
+  },
+  "welcomeOptional": {
+    "message": "ไม่บังคับ"
+  },
+  "welcomePinDone": {
+    "message": "ปักหมุดสำเร็จแล้ว!"
+  },
+  "welcomeMenuHint": {
+    "message": "เปิดเมนูส่วนขยายของเบราว์เซอร์เพื่อเข้าถึงการตั้งค่า หากไม่เห็นไอคอนใน Edge ให้เลือก ⋯ → ส่วนขยาย"
+  },
+  "welcomePinHint": {
+    "message": "คลิกไอคอนปักหมุดหรือแสดงในแถบเครื่องมือข้างส่วนขยาย"
+  },
+  "welcomeReady": {
+    "message": "พร้อมแล้ว!"
+  },
+  "welcomeDone": {
+    "message": "เสร็จสิ้น"
+  },
+  "welcomePending": {
+    "message": "ยังไม่เสร็จ"
+  },
+  "welcomePracticeDone": {
+    "message": "ลองทั้งสองคำสั่งสำเร็จแล้ว!"
+  },
+  "welcomeTypeFirst": {
+    "message": "พิมพ์ข้อความก่อนลองปุ่มส่ง"
+  },
+  "welcomeOffPractice": {
+    "message": "ส่วนขยายปิดอยู่ เปิดอีกครั้งได้จากป๊อปอัปของส่วนขยาย"
+  },
+  "welcomeOther": {
+    "message": "ดูส่วนขยายอื่น ๆ"
   }
 }

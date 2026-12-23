@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "Gebruik Enter voor een nieuwe regel in Claude, voorkom onbedoeld verzenden en kies je eigen sneltoets om berichten te versturen."
+    "message": "Gebruik Enter voor een nieuwe regel in Claude, zonder per ongeluk te verzenden. Verzend met Shift+Enter, Ctrl+Enter of ⌘+Enter."
   },
   "enableEnterControl": {
     "message": "Besturing van de Enter-toets inschakelen"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "Automatisch"
+  },
+  "welcomeFeatureA": {
+    "message": "Druk op Enter voor een nieuwe regel."
+  },
+  "welcomeFeatureB": {
+    "message": "Verstuur met de toetsen die je kiest."
+  },
+  "welcomeThanks": {
+    "message": "Bedankt voor het installeren! Je kunt de sneltoets voor versturen altijd wijzigen."
+  },
+  "welcomeReload": {
+    "message": "Laad geopende AI-pagina’s opnieuw."
+  },
+  "welcomeNewLine": {
+    "message": "Nieuwe regel"
+  },
+  "welcomeSend": {
+    "message": "Versturen"
+  },
+  "welcomeTry": {
+    "message": "Probeer de toetsen hier"
+  },
+  "welcomePlaceholder": {
+    "message": "Typ hier en druk op Enter voor een nieuwe regel."
+  },
+  "welcomePractice": {
+    "message": "Alleen om te oefenen. Wat je typt wordt niet verstuurd of opgeslagen."
+  },
+  "welcomeNewLineOkay": {
+    "message": "Nieuwe regel toegevoegd. Probeer nu de sneltoets voor versturen."
+  },
+  "welcomeMatched": {
+    "message": "Sneltoets voor versturen herkend. Er is niets verstuurd."
+  },
+  "welcomeWrongKey": {
+    "message": "Probeer de hierboven getoonde sneltoets voor versturen."
+  },
+  "welcomeSettings": {
+    "message": "Instellingen"
+  },
+  "settingsGuide": {
+    "message": "Instellingen en handleiding"
+  },
+  "rateTitle": {
+    "message": "Deze extensie beoordelen"
+  },
+  "serviceError": {
+    "message": "De instellingen konden niet worden gewijzigd. Probeer het opnieuw."
+  },
+  "welcomeInstalled": {
+    "message": "Installatie voltooid"
+  },
+  "welcomePinTitle": {
+    "message": "Vastmaken aan de werkbalk"
+  },
+  "welcomeOptional": {
+    "message": "Optioneel"
+  },
+  "welcomePinDone": {
+    "message": "Vastgemaakt!"
+  },
+  "welcomeMenuHint": {
+    "message": "Open het extensiemenu van de browser voor de instellingen. Gebruik in Edge ⋯ → Extensies als het pictogram verborgen is."
+  },
+  "welcomePinHint": {
+    "message": "Klik naast de extensie op het pictogram voor vastmaken of tonen op de werkbalk."
+  },
+  "welcomeReady": {
+    "message": "Alles klaar!"
+  },
+  "welcomeDone": {
+    "message": "Voltooid"
+  },
+  "welcomePending": {
+    "message": "Niet voltooid"
+  },
+  "welcomePracticeDone": {
+    "message": "Beide handelingen zijn succesvol getest!"
+  },
+  "welcomeTypeFirst": {
+    "message": "Typ iets voordat je de verzendtoets probeert."
+  },
+  "welcomeOffPractice": {
+    "message": "De extensie is uitgeschakeld. Schakel deze weer in via het extensievenster."
+  },
+  "welcomeOther": {
+    "message": "Andere extensies bekijken"
   }
 }

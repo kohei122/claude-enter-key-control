@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "Натискайте Enter для нового рядка в Claude, уникайте випадкового надсилання й вибирайте зручну комбінацію для надсилання."
+    "message": "Enter додає новий рядок у Claude й захищає від випадкового надсилання. Виберіть сполучення: Shift+Enter, Ctrl+Enter або ⌘+Enter."
   },
   "enableEnterControl": {
     "message": "Увімкнути керування клавішею Enter"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "Автоматично"
+  },
+  "welcomeFeatureA": {
+    "message": "Натисніть Enter для нового рядка."
+  },
+  "welcomeFeatureB": {
+    "message": "Надсилайте за допомогою вибраних клавіш."
+  },
+  "welcomeThanks": {
+    "message": "Дякуємо за встановлення! Сполучення клавіш для надсилання можна змінити будь-коли."
+  },
+  "welcomeReload": {
+    "message": "Оновіть уже відкриті сторінки ШІ."
+  },
+  "welcomeNewLine": {
+    "message": "Новий рядок"
+  },
+  "welcomeSend": {
+    "message": "Надіслати"
+  },
+  "welcomeTry": {
+    "message": "Спробуйте клавіші тут"
+  },
+  "welcomePlaceholder": {
+    "message": "Введіть текст і натисніть Enter для нового рядка."
+  },
+  "welcomePractice": {
+    "message": "Лише для вправ. Ваш текст не надсилається й не зберігається."
+  },
+  "welcomeNewLineOkay": {
+    "message": "Новий рядок додано. Спробуйте сполучення клавіш для надсилання."
+  },
+  "welcomeMatched": {
+    "message": "Сполучення розпізнано. Нічого не надіслано."
+  },
+  "welcomeWrongKey": {
+    "message": "Спробуйте показане вище сполучення для надсилання."
+  },
+  "welcomeSettings": {
+    "message": "Налаштування"
+  },
+  "settingsGuide": {
+    "message": "Налаштування й довідка"
+  },
+  "rateTitle": {
+    "message": "Оцінити розширення"
+  },
+  "serviceError": {
+    "message": "Не вдалося змінити налаштування. Спробуйте ще раз."
+  },
+  "welcomeInstalled": {
+    "message": "Встановлення завершено"
+  },
+  "welcomePinTitle": {
+    "message": "Закріпити на панелі інструментів"
+  },
+  "welcomeOptional": {
+    "message": "Необов’язково"
+  },
+  "welcomePinDone": {
+    "message": "Розширення закріплено!"
+  },
+  "welcomeMenuHint": {
+    "message": "Відкрийте меню розширень браузера для доступу до налаштувань. Якщо значок приховано в Edge, виберіть ⋯ → Розширення."
+  },
+  "welcomePinHint": {
+    "message": "Натисніть значок закріплення або показу на панелі поруч із розширенням."
+  },
+  "welcomeReady": {
+    "message": "Усе готово!"
+  },
+  "welcomeDone": {
+    "message": "Виконано"
+  },
+  "welcomePending": {
+    "message": "Не виконано"
+  },
+  "welcomePracticeDone": {
+    "message": "Обидві дії успішно перевірено!"
+  },
+  "welcomeTypeFirst": {
+    "message": "Введіть текст перед перевіркою клавіші надсилання."
+  },
+  "welcomeOffPractice": {
+    "message": "Розширення вимкнено. Увімкніть його в панелі розширення."
+  },
+  "welcomeOther": {
+    "message": "Переглянути інші розширення"
   }
 }

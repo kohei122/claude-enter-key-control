@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "Gunakan Enter untuk membuat baris baru di Claude, cegah pesan terkirim tanpa sengaja, dan pilih pintasan untuk mengirim."
+    "message": "Enter membuat baris baru di Claude agar tidak terkirim tanpa sengaja. Pilih pintasan: Shift+Enter, Ctrl+Enter, ⌘+Enter, dll."
   },
   "enableEnterControl": {
     "message": "Aktifkan kontrol tombol Enter"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "Otomatis"
+  },
+  "welcomeFeatureA": {
+    "message": "Tekan Enter untuk membuat baris baru."
+  },
+  "welcomeFeatureB": {
+    "message": "Kirim dengan tombol pilihan Anda."
+  },
+  "welcomeThanks": {
+    "message": "Terima kasih telah memasang ekstensi ini! Pintasan kirim bisa diubah kapan saja."
+  },
+  "welcomeReload": {
+    "message": "Muat ulang halaman AI yang sudah terbuka."
+  },
+  "welcomeNewLine": {
+    "message": "Baris baru"
+  },
+  "welcomeSend": {
+    "message": "Kirim"
+  },
+  "welcomeTry": {
+    "message": "Coba tombolnya di sini"
+  },
+  "welcomePlaceholder": {
+    "message": "Ketik di sini, lalu tekan Enter untuk membuat baris baru."
+  },
+  "welcomePractice": {
+    "message": "Hanya untuk latihan. Ketikan Anda tidak dikirim atau disimpan."
+  },
+  "welcomeNewLineOkay": {
+    "message": "Baris baru ditambahkan. Sekarang coba pintasan kirim."
+  },
+  "welcomeMatched": {
+    "message": "Pintasan kirim terdeteksi. Tidak ada yang dikirim."
+  },
+  "welcomeWrongKey": {
+    "message": "Coba pintasan kirim yang tercantum di atas."
+  },
+  "welcomeSettings": {
+    "message": "Pengaturan"
+  },
+  "settingsGuide": {
+    "message": "Pengaturan dan panduan"
+  },
+  "rateTitle": {
+    "message": "Beri nilai ekstensi ini"
+  },
+  "serviceError": {
+    "message": "Setelan tidak dapat diubah. Coba lagi."
+  },
+  "welcomeInstalled": {
+    "message": "Instalasi selesai"
+  },
+  "welcomePinTitle": {
+    "message": "Sematkan ke bilah alat"
+  },
+  "welcomeOptional": {
+    "message": "Opsional"
+  },
+  "welcomePinDone": {
+    "message": "Berhasil disematkan!"
+  },
+  "welcomeMenuHint": {
+    "message": "Buka menu ekstensi browser untuk mengakses pengaturan. Di Edge, jika ikon tersembunyi, pilih ⋯ → Ekstensi."
+  },
+  "welcomePinHint": {
+    "message": "Klik ikon sematkan atau tampilkan di bilah alat di samping ekstensi."
+  },
+  "welcomeReady": {
+    "message": "Semua siap!"
+  },
+  "welcomeDone": {
+    "message": "Selesai"
+  },
+  "welcomePending": {
+    "message": "Belum selesai"
+  },
+  "welcomePracticeDone": {
+    "message": "Kedua tindakan berhasil dicoba!"
+  },
+  "welcomeTypeFirst": {
+    "message": "Ketik sesuatu sebelum mencoba tombol kirim."
+  },
+  "welcomeOffPractice": {
+    "message": "Ekstensi dinonaktifkan. Aktifkan kembali dari panel ekstensi."
+  },
+  "welcomeOther": {
+    "message": "Lihat ekstensi lain"
   }
 }

@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "Użyj Enter, aby rozpocząć nowy wiersz w Claude. Unikaj przypadkowego wysyłania i wybierz skrót do wysyłania wiadomości."
+    "message": "Enter wstawia nowy wiersz w Claude i chroni przed wysłaniem przez pomyłkę. Wybierz skrót: Shift+Enter, Ctrl+Enter lub ⌘+Enter."
   },
   "enableEnterControl": {
     "message": "Włącz sterowanie klawiszem Enter"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "Automatycznie"
+  },
+  "welcomeFeatureA": {
+    "message": "Naciśnij Enter, aby przejść do nowego wiersza."
+  },
+  "welcomeFeatureB": {
+    "message": "Wysyłaj wybranym skrótem."
+  },
+  "welcomeThanks": {
+    "message": "Dziękujemy za instalację! Skrót wysyłania możesz w każdej chwili zmienić."
+  },
+  "welcomeReload": {
+    "message": "Odśwież otwarte wcześniej strony z AI."
+  },
+  "welcomeNewLine": {
+    "message": "Nowy wiersz"
+  },
+  "welcomeSend": {
+    "message": "Wyślij"
+  },
+  "welcomeTry": {
+    "message": "Wypróbuj klawisze tutaj"
+  },
+  "welcomePlaceholder": {
+    "message": "Wpisz tekst i naciśnij Enter, aby przejść do nowego wiersza."
+  },
+  "welcomePractice": {
+    "message": "Tylko do ćwiczeń. Twoje wpisy nie są wysyłane ani zapisywane."
+  },
+  "welcomeNewLineOkay": {
+    "message": "Dodano nowy wiersz. Teraz wypróbuj skrót wysyłania."
+  },
+  "welcomeMatched": {
+    "message": "Rozpoznano skrót wysyłania. Niczego nie wysłano."
+  },
+  "welcomeWrongKey": {
+    "message": "Wypróbuj pokazany wyżej skrót wysyłania."
+  },
+  "welcomeSettings": {
+    "message": "Ustawienia"
+  },
+  "settingsGuide": {
+    "message": "Ustawienia i poradnik"
+  },
+  "rateTitle": {
+    "message": "Oceń to rozszerzenie"
+  },
+  "serviceError": {
+    "message": "Nie można zmienić ustawień. Spróbuj ponownie."
+  },
+  "welcomeInstalled": {
+    "message": "Instalacja zakończona"
+  },
+  "welcomePinTitle": {
+    "message": "Przypnij do paska narzędzi"
+  },
+  "welcomeOptional": {
+    "message": "Opcjonalnie"
+  },
+  "welcomePinDone": {
+    "message": "Przypięto pomyślnie!"
+  },
+  "welcomeMenuHint": {
+    "message": "Otwórz menu rozszerzeń przeglądarki, aby przejść do ustawień. Jeśli ikona jest ukryta w Edge, wybierz ⋯ → Rozszerzenia."
+  },
+  "welcomePinHint": {
+    "message": "Kliknij ikonę przypinania lub wyświetlania na pasku obok rozszerzenia."
+  },
+  "welcomeReady": {
+    "message": "Wszystko gotowe!"
+  },
+  "welcomeDone": {
+    "message": "Zakończono"
+  },
+  "welcomePending": {
+    "message": "Niezakończono"
+  },
+  "welcomePracticeDone": {
+    "message": "Obie czynności przetestowano pomyślnie!"
+  },
+  "welcomeTypeFirst": {
+    "message": "Wpisz tekst przed wypróbowaniem klawisza wysyłania."
+  },
+  "welcomeOffPractice": {
+    "message": "Rozszerzenie jest wyłączone. Włącz je ponownie w panelu rozszerzenia."
+  },
+  "welcomeOther": {
+    "message": "Zobacz inne rozszerzenia"
   }
 }

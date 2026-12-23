@@ -6,7 +6,7 @@
     "message": "Claude Enter Key Control"
   },
   "appDescription": {
-    "message": "Utilisez Entrée pour revenir à la ligne dans Claude. Évitez les envois accidentels et choisissez votre raccourci d’envoi."
+    "message": "Entrée pour les sauts de ligne dans Claude, sans envoi accidentel. Choisissez Maj+Entrée, Ctrl+Entrée, ⌘+Entrée, etc. pour envoyer."
   },
   "enableEnterControl": {
     "message": "Activer le réglage de la touche Entrée"
@@ -52,5 +52,92 @@
   },
   "modeAuto": {
     "message": "Automatique"
+  },
+  "welcomeFeatureA": {
+    "message": "Appuyez sur Entrée pour aller à la ligne."
+  },
+  "welcomeFeatureB": {
+    "message": "Envoyez avec les touches de votre choix."
+  },
+  "welcomeThanks": {
+    "message": "Merci d’avoir installé l’extension ! Le raccourci d’envoi peut être modifié à tout moment."
+  },
+  "welcomeReload": {
+    "message": "Actualisez les pages d’IA déjà ouvertes."
+  },
+  "welcomeNewLine": {
+    "message": "Saut de ligne"
+  },
+  "welcomeSend": {
+    "message": "Envoyer"
+  },
+  "welcomeTry": {
+    "message": "Essayez les touches ici"
+  },
+  "welcomePlaceholder": {
+    "message": "Saisissez du texte ici, puis appuyez sur Entrée pour aller à la ligne."
+  },
+  "welcomePractice": {
+    "message": "Pour s’entraîner uniquement. Votre saisie n’est ni envoyée ni enregistrée."
+  },
+  "welcomeNewLineOkay": {
+    "message": "Saut de ligne ajouté. Essayez maintenant le raccourci d’envoi."
+  },
+  "welcomeMatched": {
+    "message": "Raccourci d’envoi reconnu. Rien n’a été envoyé."
+  },
+  "welcomeWrongKey": {
+    "message": "Essayez le raccourci d’envoi indiqué ci-dessus."
+  },
+  "welcomeSettings": {
+    "message": "Paramètres"
+  },
+  "settingsGuide": {
+    "message": "Paramètres et guide"
+  },
+  "rateTitle": {
+    "message": "Évaluer cette extension"
+  },
+  "serviceError": {
+    "message": "Impossible de modifier les paramètres. Réessayez."
+  },
+  "welcomeInstalled": {
+    "message": "Installation terminée"
+  },
+  "welcomePinTitle": {
+    "message": "Épingler à la barre d’outils"
+  },
+  "welcomeOptional": {
+    "message": "Facultatif"
+  },
+  "welcomePinDone": {
+    "message": "Extension épinglée !"
+  },
+  "welcomeMenuHint": {
+    "message": "Ouvrez le menu Extensions du navigateur pour accéder aux paramètres. Dans Edge, si l’icône est masquée, utilisez ⋯ → Extensions."
+  },
+  "welcomePinHint": {
+    "message": "Cliquez sur l’icône d’épingle ou d’affichage dans la barre à côté de l’extension."
+  },
+  "welcomeReady": {
+    "message": "Tout est prêt !"
+  },
+  "welcomeDone": {
+    "message": "Terminé"
+  },
+  "welcomePending": {
+    "message": "Non terminé"
+  },
+  "welcomePracticeDone": {
+    "message": "Les deux opérations ont été testées !"
+  },
+  "welcomeTypeFirst": {
+    "message": "Saisissez du texte avant de tester la touche d’envoi."
+  },
+  "welcomeOffPractice": {
+    "message": "L’extension est désactivée. Réactivez-la depuis son panneau."
+  },
+  "welcomeOther": {
+    "message": "Voir les autres extensions"
   }
 }

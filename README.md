@@ -28,6 +28,17 @@ A Chrome extension that prevents accidental message sending in Claude.
 
 ## Changelog
 
+### 1.5.0
+- Added a local welcome page for first-time installation, with pinning guidance and simulated newline/send practice.
+- Displays the actual toolbar pinning state where the browser API supports it.
+- Welcome settings and the existing popup share the same saved preferences. Updates do not open the welcome page.
+
+### 1.4.4
+- Expanded localization from seven to twenty languages.
+
+### 1.4.3
+- Fixed incorrect Shift+Enter sending when Cmd+Enter was selected on Mac.
+
 ### 1.4.1
 - Strengthened fail-closed send detection for Claude composers.
 - Suppressed shortcut sending when multiple live inputs share an ambiguous send context.
